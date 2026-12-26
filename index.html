@@ -83,10 +83,10 @@
     .ch-mat img.on { opacity: 1; }
     .ch-plaque { position: relative; z-index: 1; margin-top: 24px; text-align: center; width: min(37vw, 430px); }
     .ch-ptitle { font-family: var(--serif); font-style: italic; font-size: 22px; color: #f2e9d7; min-height: 28px; transition: opacity .4s; }
-    .ch-pmeta { font-family: var(--meta); font-size: 10.5px; letter-spacing: .22em; text-transform: uppercase; color: #9a8d75; margin-top: 8px; }
+    .ch-pmeta { font-family: var(--meta); font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: #9a8d75; margin-top: 8px; }
     .ch-bar { position: relative; height: 2px; background: rgba(201,162,75,.18); margin: 18px auto 0; border-radius: 2px; overflow: hidden; max-width: 280px; }
     .ch-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #c9a24b; }
-    .ch-count { font-family: var(--meta); font-size: 10.5px; letter-spacing: .2em; color: #c9a24b; margin-top: 12px; font-variant-numeric: tabular-nums; }
+    .ch-count { font-family: var(--meta); font-size: 12px; letter-spacing: .2em; color: #c9a24b; margin-top: 12px; font-variant-numeric: tabular-nums; }
     @keyframes chUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
     @media (max-width: 860px) {
       .ch { grid-template-columns: 1fr; grid-template-rows: 1fr auto; text-align: center; }
@@ -175,7 +175,7 @@
     /* FOOTER */
     footer { background: var(--off-white); border-top: 1px solid rgba(0,0,0,0.08); padding: 32px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
     footer p { font-size: 12px; color: var(--mid-gray); }
-    .fl { display: flex; gap: 18px; }
+    .fl { display: flex; flex-wrap: wrap; gap: 8px 18px; }
     .fl a { font-size: 12px; color: var(--mid-gray); text-decoration: none; transition: color 0.2s; }
     .fl a:hover { color: var(--dark); }
 
@@ -327,7 +327,7 @@
       <div class="ch-ptitle" id="chTitle">Sea of Galilee</div>
       <div class="ch-pmeta">Acrylic on canvas</div>
       <div class="ch-bar"><div class="ch-fill" id="chFill"></div></div>
-      <div class="ch-count" id="chCount">No. 01 / 05</div>
+      <div class="ch-count" id="chCount">No. 01 / 06</div>
     </div>
   </div>
 </section>
@@ -560,7 +560,15 @@
       <div class="gi-cap">Old Train Station</div>
     </div>
 
-    <!-- ── JERUSALEM — NACHLAOT (7) ── -->
+    <!-- ── JERUSALEM — NACHLAOT (9) ── -->
+    <div class="gi" data-cat="jerusalem" onclick="lbOpen(this)">
+      <img src="new%20painting/jerusalem/Courtyard%20in%20Nachlaot.jpg" data-full="new%20painting/jerusalem/Courtyard%20in%20Nachlaot.jpg" alt="Courtyard in Nachlaot" loading="lazy">
+      <div class="gi-cap">Courtyard in Nachlaot</div>
+    </div>
+    <div class="gi" data-cat="jerusalem" onclick="lbOpen(this)">
+      <img src="new%20painting/jerusalem/Alley%20in%20Nachlaot.jpg" data-full="new%20painting/jerusalem/Alley%20in%20Nachlaot.jpg" alt="Alley in Nachlaot" loading="lazy">
+      <div class="gi-cap">Alley in Nachlaot</div>
+    </div>
     <div class="gi" data-cat="jerusalem" onclick="lbOpen(this)">
       <img src="Ron%20Levy%20%E2%80%94%20Paintings_files/20250824_210304-1024x1003-640x480.jpg" data-full="Ron%20Levy%20%E2%80%94%20Paintings_files/20250824_210304-1024x1003-640x480.jpg" alt="Nachlaot I" loading="lazy">
       <div class="gi-cap">Nachlaot I</div>
@@ -590,7 +598,7 @@
       <div class="gi-cap">Nachlaot VII</div>
     </div>
 
-    <!-- ── LANDSCAPE — RURAL (4) ── -->
+    <!-- ── LANDSCAPE — RURAL (5) ── -->
     <div class="gi" data-cat="landscape" onclick="lbOpen(this)">
       <img src="Ron%20Levy%20%E2%80%94%20Paintings_files/20250106_234609-1-1024x335-640x480.jpg" data-full="Ron%20Levy%20%E2%80%94%20Paintings_files/20250106_234609-1-1024x335-640x480.jpg" alt="Rural Landscape I" loading="lazy">
       <div class="gi-cap">Rural Landscape I</div>
@@ -606,6 +614,10 @@
     <div class="gi" data-cat="landscape" onclick="lbOpen(this)">
       <img src="Ron%20Levy%20%E2%80%94%20Paintings_files/20250106_233944-1-1024x346-640x480.jpg" data-full="Ron%20Levy%20%E2%80%94%20Paintings_files/20250106_233944-1-1024x346-640x480.jpg" alt="Rural Landscape IV" loading="lazy">
       <div class="gi-cap">Rural Landscape IV</div>
+    </div>
+    <div class="gi" data-cat="landscape" onclick="lbOpen(this)">
+      <img src="new%20painting/landscape/Rocks%20near%20Baku.jpg" data-full="new%20painting/landscape/Rocks%20near%20Baku.jpg" alt="Rocks near Baku" loading="lazy">
+      <div class="gi-cap">Rocks near Baku</div>
     </div>
 
     <!-- ── LANDSCAPE — EMEK YIZRAEL (2) ── -->
@@ -833,6 +845,7 @@
   var P = 'Ron Levy — Paintings_files/', U = 'new painting/urban/';
   var feature = [
     { src: P + 'Sea-Abstract-2-1007x1024-640x480.jpeg', title: 'Sea of Galilee' },
+    { src: 'new painting/jerusalem/Alley in Nachlaot.jpg', title: 'Alley in Nachlaot' },
     { src: P + 'Yo-Yo-Ma-731x1024-640x480.jpeg', title: 'Yo-Yo Ma' },
     { src: U + 'Jaffa Port.jpg', title: 'Jaffa Port' },
     { src: P + '20250106_130034-1-1024x1007-640x480.jpg', title: 'Emek Yizrael' },

@@ -183,7 +183,7 @@ footer {
   justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
 }
 footer p { font-size: 12px; color: var(--mid-gray); }
-.fl { display: flex; gap: 18px; }
+.fl { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .fl a { font-size: 12px; color: var(--mid-gray); text-decoration: none; transition: color 0.2s; }
 .fl a:hover { color: var(--dark); }
 
